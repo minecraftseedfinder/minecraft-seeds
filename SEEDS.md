@@ -7,7 +7,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 4754 | Java | 26.3 | The Everything Seed | Ancient City (222b), Woodland Mansion (439b), Village (535b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
 | 963 | Java | 26.3 | Ancient City + Trial Chamber Combo | Ancient City (306b), Ocean Monument (578b), Trial Chamber (903b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
 | 1965 | Java | 26.3 | Double Village Start | Village (288b), Village (329b), Ancient City (379b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
-| 2565 | Java | 26.3 | Monument + Mansion | Ocean Monument (466b), Woodland Mansion (472b), Village (931b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
+| 2565 | Java | 26.3 | Monument + Mansion | Ocean Monument (466b), Woodland Mansion (472b), Village (931b) | https://minecraftseedfinder.com/best-minecraft-seeds/ 
 | 2324 | Java | 26.3 | Double Ancient City | Ancient City (215b), Village (444b), Ancient City (496b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
 | 808 | Java | 26.3 | Village ~100 Blocks From Spawn | Village (~100b), Igloo (~130b), Ancient City (~340b) | https://minecraftseedfinder.com/best-minecraft-seeds/village-seeds/ |
 | 2623 | Java | 26.3 | Double Village With Ancient City | Village (~130b), Ancient City (~270b), Village (~380b) | https://minecraftseedfinder.com/best-minecraft-seeds/village-seeds/ |
@@ -206,3 +206,8 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | -1122334455 | Bedrock | version not stated on page | PS5 | Stronghold portal room under Plains Village (X: 1208, Z: -376) | https://minecraftseedfinder.com/best-minecraft-seeds/ps5/ |
 
 | 1928 | Bedrock | Recent Bedrock (26.x) | Switch 2 | 54.9% ocean, Ruined Portal (~11 blocks), Village (~297 blocks), Shipwreck (~376 blocks), Ocean Monument (~419 blocks) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-switch-2/ |
+| 3998 | Java | 26.3 | Coastal Adventure | Ocean Monument (401b), Village (560b), Ancient City (574b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
+| 4345 | Java | 26.3 | Village Duo + Deep Dark | Ancient City (266b), Village (311b), Village (461b) | https://minecraftseedfinder.com/best-minecraft-seeds/   |
+| 3874 | Java | 26.3 | Jungle + Mansion | Ancient City (380b), Woodland Mansion (435b), Jungle Temple (639b) | https://minecraftseedfinder.com/best-minecraft-seds/ |
+| 2655 | Java | 26.3 | Mansion at Your Doorstep | Woodland Mansion (253b), Ancient City (334b) | https://minecraftseedfinder.com/best-minecraft-seeds/ 
+| 2881 | Java | 26.3 | Explorer's Mix | Ancient City (204b), Woodland Mansion (555b), Shipwreck (633b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
