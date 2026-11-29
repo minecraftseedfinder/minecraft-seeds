@@ -208,6 +208,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 1928 | Bedrock | Recent Bedrock (26.x) | Switch 2 | 54.9% ocean, Ruined Portal (~11 blocks), Village (~297 blocks), Shipwreck (~376 blocks), Ocean Monument (~419 blocks) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-switch-2/ |
 | 3998 | Java | 26.3 | Coastal Adventure | Ocean Monument (401b), Village (560b), Ancient City (574b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
 | 4345 | Java | 26.3 | Village Duo + Deep Dark | Ancient City (266b), Village (311b), Village (461b) | https://minecraftseedfinder.com/best-minecraft-seeds/   |
-| 3874 | Java | 26.3 | Jungle + Mansion | Ancient City (380b), Woodland Mansion (435b), Jungle Temple (639b) | https://minecraftseedfinder.com/best-minecraft-seds/ |
+| 3874 | Java | 26.3 | Jungle + Mansion | Ancient City (380b), Woodland Mansion (435b), Jungle Temple (639b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
 | 2655 | Java | 26.3 | Mansion at Your Doorstep | Woodland Mansion (253b), Ancient City (334b) | https://minecraftseedfinder.com/best-minecraft-seeds/ 
 | 2881 | Java | 26.3 | Explorer's Mix | Ancient City (204b), Woodland Mansion (555b), Shipwreck (633b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
