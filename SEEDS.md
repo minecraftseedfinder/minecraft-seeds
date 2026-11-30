@@ -211,3 +211,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 3874 | Java | 26.3 | Jungle + Mansion | Ancient City (380b), Woodland Mansion (435b), Jungle Temple (639b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
 | 2655 | Java | 26.3 | Mansion at Your Doorstep | Woodland Mansion (253b), Ancient City (334b) | https://minecraftseedfinder.com/best-minecraft-seeds/ 
 | 2881 | Java | 26.3 | Explorer's Mix | Ancient City (204b), Woodland Mansion (555b), Shipwreck (633b) | https://minecraftseedfinder.com/best-minecraft-seeds/ |
+| 19108 | Java | 26.3 | Village at spawn | Village (~16b), Trial Chambers (~125b, ~208b), Jungle Temple (~374b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
+| 15941 | Java | 26.3 | Village at spawn | Villages (~32b and ~167b), Trial Chamber (~224b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
+| 2446 | Java | 26.3 | Village at spawn | Village (~16b), Shipwreck (~72b), Trial Chamber (~304b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
