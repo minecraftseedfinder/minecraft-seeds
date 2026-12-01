@@ -45,6 +45,9 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 3023 | Java | 26.3 | Desert Village 616 Blocks From Spawn, Trial Chamber at 93 | Trial Chamber (~93 blocks), Desert Village (~616), Pillager Outpost (~631), Desert Temple (~741), Shipwreck (~275) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-desert/ |
 | 18434 | Java | 26.3 | Desert Village 487 Blocks From Spawn, Ancient City at 129 | Ancient City (~129 blocks), Trial Chamber (~330), Desert Village (~487), Desert Temple (~487), Shipwreck (~852) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-desert/ |
 
+| 1069 | Java | 26.3 | Mushroom island | Mushroom Fields (~456 blocks), Trial Chamber (~137), Village on snowy shore (~198), Ocean Monument (~417) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-mushroom-island/ |
+| 1041 | Java | 26.3 | Mushroom island | Village (~179 blocks), Trial Chamber (~306), Ancient City (~330), Ocean Monument (~396), Mushroom Fields (~523) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-mushroom-island/ |
+| 1270 | Java | 26.3 | Mushroom island | Village with cherry grove (~145 blocks), Trial Chamber (~148), Ocean Monument (~322), Mushroom Fields (~533), 44 distinct biomes | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-mushroom-island/ |
 
 
 | 81964461562678 | Java | 26.3 | Dappled Forest at Spawn | Dappled Forest at spawn, Ancient City (~233b), Abandoned Camp nearby, Cherry Grove (~143b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-dappled-forest-seed/ |
