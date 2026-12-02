@@ -217,3 +217,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 19108 | Java | 26.3 | Village at spawn | Village (~16b), Trial Chambers (~125b, ~208b), Jungle Temple (~374b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
 | 15941 | Java | 26.3 | Village at spawn | Villages (~32b and ~167b), Trial Chamber (~224b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
 | 2446 | Java | 26.3 | Village at spawn | Village (~16b), Shipwreck (~72b), Trial Chamber (~304b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
+| 13716 | Java | 26.3 | Swamp | Witch Hut (~113b), Witch Hut (~369b), Swamp 2.0%, Slime chunk (~25b) | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
+| 7628 | Java | 26.3 | Swamp | Jungle Temple (~280b), Village (~193b), Witch Hut (~1,442b), Slime chunk (~25b), Swamp 1.7% | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
+| 8958 | Java | 26.3 | Swamp | Witch Hut (~295b), Witch Hut (~562b), Swamp 3.5%, Ocean Monument (~832b), Slime chunk (~25b) | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
