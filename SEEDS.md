@@ -220,3 +220,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 13716 | Java | 26.3 | Swamp | Witch Hut (~113b), Witch Hut (~369b), Swamp 2.0%, Slime chunk (~25b) | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
 | 7628 | Java | 26.3 | Swamp | Jungle Temple (~280b), Village (~193b), Witch Hut (~1,442b), Slime chunk (~25b), Swamp 1.7% | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
 | 8958 | Java | 26.3 | Swamp | Witch Hut (~295b), Witch Hut (~562b), Swamp 3.5%, Ocean Monument (~832b), Slime chunk (~25b) | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
+
+| 665 | Java | 26.3 | Desert Temple 389 Blocks From Spawn | Village (~208 blocks), Trial Chamber (~329), Desert Temple (~389), Ocean Monument (~408), Shipwreck (~244) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-desert/ |
+| 185 | Java | 26.3 | Desert Temple 498 Blocks From Spawn, Village at 125 | Village (~125 blocks), Trial Chamber (~309), Desert Temple (~498), Shipwreck (~461), Jungle (~1,099) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-desert/ |
