@@ -223,3 +223,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 
 | 665 | Java | 26.3 | Desert Temple 389 Blocks From Spawn | Village (~208 blocks), Trial Chamber (~329), Desert Temple (~389), Ocean Monument (~408), Shipwreck (~244) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-desert/ |
 | 185 | Java | 26.3 | Desert Temple 498 Blocks From Spawn, Village at 125 | Village (~125 blocks), Trial Chamber (~309), Desert Temple (~498), Shipwreck (~461), Jungle (~1,099) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-desert/ |
+
+| -2098004362385192995 | Java & Bedrock | version not stated on page | Multiplayer | Twin valleys separated by frozen peaks; cherry grove vs forest/meadow; valleys at X 58, Z -14; village at X -441, Z 247 | https://minecraftseedfinder.com/best-minecraft-seeds/multiplayer/ |
+| 9064150133272194 | Java & Bedrock | version not stated on page | Multiplayer | Double-village lake surrounded by mountains; villages behind spawn at X -12, Z 35 | https://minecraftseedfinder.com/best-minecraft-seeds/multiplayer/ |
+| -4388662201997434623 | Java & Bedrock | version not stated on page | Multiplayer | Ice spikes colliding with badlands; biome border near X 598, Z 391 | https://minecraftseedfinder.com/best-minecraft-seeds/multiplayer/ |
