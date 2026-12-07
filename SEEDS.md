@@ -194,6 +194,8 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | -246009129645112791 | Java & Bedrock | version not stated on page | Multiplayer | Twin islands 250 blocks apart; Islands at X 0, Z 0 and X -125, Z -250 | https://minecraftseedfinder.com/best-minecraft-seeds/multiplayer/ |
 | 37436171902825252 | Java & Bedrock | version not stated on page | Multiplayer | Two villages near spawn with ancient cities below; ancient cities at Y -51 | https://minecraftseedfinder.com/best-minecraft-seeds/multiplayer/ |
 
+| 17044 | Java | 26.3 | Mansion 229 Blocks From Spawn, Shipwreck at 113 | Shipwreck (~113b), Woodland Mansion (~229b), Trial Chamber (~306b), Village (~774b), Ancient City (~953b) | https://minecraftseedfinder.com/best-minecraft-seeds/mansion/ |
+| 10109 | Java | 26.3 | Mansion 260 Blocks From Spawn, Shipwreck at 170 | Trial Chamber (~148b), Shipwreck (~170b), Woodland Mansion (~260b), Ocean Monument (~816b), Village (~1,009b) | https://minecraftseedfinder.com/best-minecraft-seeds/mansion/ |
 | 4606 | Java | 26.3 | Swamp | Witch Hut (~36b), Village (~703b), Ocean Monument (~580b), Slime chunk (~34b), Swamp 0.9%, Mangrove Swamp 1.1% | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
 | 5402 | Java | 26.3 | Swamp | Witch Hut (~160b), Village (~163b), Witch Hut (~750b), Slime chunk (~25b), Swamp 9.2%, Mangrove Swamp 4.9% | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
 | 18574 | Java | 26.3 | Swamp | Swamp 2.6% + Mangrove Swamp 3.5%, Village (~333b), Ocean Monument (~326b), Witch Hut (~1,017b), Slime chunk (~11b) | https://minecraftseedfinder.com/best-minecraft-seeds/swamp/ |
