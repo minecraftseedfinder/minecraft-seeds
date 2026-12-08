@@ -235,3 +235,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 445566778 | Bedrock | version not stated on page | PS5 | A badlands mesa with an exposed abandoned mineshaft at X: -200, Z: 640, next to a savanna village at X: -96, Z: 480. Mineshafts mean easy rails, minecarts and cave spider spawners for XP farms, while the mesa gives you terracotta in every color for builders. | https://minecraftseedfinder.com/best-minecraft-seeds/ps5/ |
 
 | 12608 | Java | 26.3 | 33 Biomes, Outpost at 314 | 33 distinct biomes, Trial Chamber (~192 blocks), Shipwreck (~240), Pillager Outpost (~314), Ocean Monument (~378) | https://minecraftseedfinder.com/best-minecraft-seeds/all-biomes/ |
+
+| -4679469623544687709 | Java | 1.20–1.21 era (verify grove on 26.3 per source page) | Cherry blossom | Large cherry grove, rolling hills, pastoral setting | https://minecraftseedfinder.com/best-minecraft-seeds/cherry-blossom/ |
+| 842595 | Java & Bedrock | 1.20–1.21 era (verify grove on 26.3 per source page) | Cherry blossom | Half cherry forest / half forest at spawn | https://minecraftseedfinder.com/best-minecraft-seeds/cherry-blossom/ |
+| 144150 | Java & Bedrock | 1.20–1.21 era (verify grove on 26.3 per source page) | Cherry blossom | Cherry grove beside savanna, striking biome border | https://minecraftseedfinder.com/best-minecraft-seeds/cherry-blossom/ |
