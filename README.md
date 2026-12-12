@@ -26,7 +26,7 @@ No seed yet? The **[Seed Finder](https://minecraftseedfinder.com/minecraft-seed-
 ## 💬 Community
 - **Discord:** https://discord.gg/39pNqPWbp — daily seed showcases & seed requests
 - **DISBOARD:** https://disboard.org/server/1562223621458493523
-- **Facebook:** https://facebook.com/61595411678962
+- **Facebook:** https://facebook.com/minecraftseedfinder
 
 ## 🌱 Suggest a seed
 Found a great seed? Open an issue in this repo with the seed number, edition, version and what's near spawn — the best finds get added to the collections.
