@@ -55,11 +55,11 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 7056296191159444483 | Java | 26.3 | Dappled Forest and Cherry Grove | Dappled Forest, Cherry Grove nearby, Mineshaft close | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-dappled-forest-seed/ |
 | 787419271612053211 | Java | 26.3 | Pixlriffs Survival Guide World | Dappled Forest, Featured in Survival Guide S3, Abandoned Camp | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-dappled-forest-seed/ |
 | 100000026363067018 | Java & Bedrock | Bedrock 26.50+ / Java 26.3+ | Dappled Forest Clearing | Dappled Forest at spawn, River, Cross-platform | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-dappled-forest-seed/ |
-|8580|Java|Java (version not stated on page)|Hardcore|Village (~36 blocks), Village at spawn, gentle plains|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/|
-|13362|Java|Java (version not stated on page)|Hardcore|Village (~36 blocks), Village at spawn, three villages nearby|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/|
-|16343|Java|Java (version not stated on page)|Hardcore|Village (~48 blocks), Village at spawn, calm terrain|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/|
-|8004|Java|Java (version not stated on page)|Hardcore|Villages (~68 blocks), Three villages in range|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/|
-|10604|Java|Java (version not stated on page)|Hardcore|Village (~80 blocks), Village at spawn, rich plains|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/|
+|8580|Java|Java (version not stated on page)|Hardcore|Village (~36 blocks), Village at spawn, gentle plains|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
+|13362|Java|Java (version not stated on page)|Hardcore|Village (~36 blocks), Village at spawn, three villages nearby|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
+|16343|Java|Java (version not stated on page)|Hardcore|Village (~48 blocks), Village at spawn, calm terrain|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
+|8004|Java|Java (version not stated on page)|Hardcore|Villages (~68 blocks), Three villages in range|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
+|10604|Java|Java (version not stated on page)|Hardcore|Village (~80 blocks), Village at spawn, rich plains|https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
 | 14045 | Java | 26.3 | Village at spawn | Village at spawn (0b), Trial Chamber (~365b), Shipwreck (~397b), Ocean Monument (~466b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
 | 3455 | Java | 26.3 | Village at spawn | Village at spawn (0b), second Village (~375b), Trial Chamber (~192b), Ocean Monument (~484b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
 | 14133 | Java | 26.3 | Village at spawn | Village at spawn (0b), Trial Chamber (~179b), Ancient City (~693b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-village-at-spawn/ |
@@ -242,3 +242,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 5157 | Java | Java (version not stated on page) | Jungle | Jungle ~4.5%, Jungle Temples (~744b, ~961b), Villages (~316b, ~432b, ~449b), Ancient Cities (~215b, ~514b) | https://minecraftseedfinder.com/best-minecraft-seeds/jungle/ |
 | 19639 | Java | Java (version not stated on page) | Jungle | Bamboo jungle ~1.5%, Jungle Temple (~679b), Villages (~173b, ~780b), pandas | https://minecraftseedfinder.com/best-minecraft-seeds/jungle/ |
 | 2686 | Java | Java (version not stated on page) | Jungle | Jungle ~6.0%, Jungle Temple (~283b), Village (~687b), Woodland Mansion (~1,002b) | https://minecraftseedfinder.com/best-minecraft-seeds/jungle/ |
+
+| 1685 | Java | Java (version not stated on page) | Hardcore | Village (~86 blocks), Ancient City, lush caves nearby | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
+| 6570 | Java | Java (version not stated on page) | Hardcore | Village (~86 blocks), desert temple loot, forest ~4.6%, plains ~4.0% | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
+| 12242 | Java | Java (version not stated on page) | Hardcore | Two villages (~86 and ~612 blocks), shipwreck (~160 blocks) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
