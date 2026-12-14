@@ -246,3 +246,9 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 1685 | Java | Java (version not stated on page) | Hardcore | Village (~86 blocks), Ancient City, lush caves nearby | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
 | 6570 | Java | Java (version not stated on page) | Hardcore | Village (~86 blocks), desert temple loot, forest ~4.6%, plains ~4.0% | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
 | 12242 | Java | Java (version not stated on page) | Hardcore | Two villages (~86 and ~612 blocks), shipwreck (~160 blocks) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-hardcore/ |
+
+| 491 | Java | 26.3 | Twin Villages Near a Jungle | Village (~290b), Village (~350b), Jungle Temple (~560b) | https://minecraftseedfinder.com/best-minecraft-seeds/village-seeds/ |
+| 1335147654919104982 | Bedrock | Bedrock (recent releases) | Everything Within Reach | Multiple major structures near spawn | https://minecraftseedfinder.com/best-minecraft-seeds/bedrock/ |
+| 898839899 | Bedrock | Bedrock (recent releases) | Village on the Hill | Village near spawn, nether ruin on a hill | https://minecraftseedfinder.com/best-minecraft-seeds/bedrock/ |
+| -578480593 | Bedrock | Bedrock (recent releases) | The Deep Desert Temple | Long desert temple near spawn, desert loot | https://minecraftseedfinder.com/best-minecraft-seeds/bedrock/ |
+| 902442027 | Bedrock | Bedrock (recent releases) | Village, Swamp, and Mesa | Village, swamp, and mesa near spawn | https://minecraftseedfinder.com/best-minecraft-seeds/bedrock/ |
