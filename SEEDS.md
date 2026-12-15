@@ -252,3 +252,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 898839899 | Bedrock | Bedrock (recent releases) | Village on the Hill | Village near spawn, nether ruin on a hill | https://minecraftseedfinder.com/best-minecraft-seeds/bedrock/ |
 | -578480593 | Bedrock | Bedrock (recent releases) | The Deep Desert Temple | Long desert temple near spawn, desert loot | https://minecraftseedfinder.com/best-minecraft-seeds/bedrock/ |
 | 902442027 | Bedrock | Bedrock (recent releases) | Village, Swamp, and Mesa | Village, swamp, and mesa near spawn | https://minecraftseedfinder.com/best-minecraft-seeds/bedrock/ |
+
+| 3224 | Java | 26.3 | The Frozen Ocean Challenge | Village (~260b), Shipwreck (~470b), Woodland Mansion (~440b) | https://minecraftseedfinder.com/best-minecraft-seeds/island/ |
+| 3694 | Java | 26.3 | Classic Island Hopping | Village (~460b), Ocean Monument (~710b), Shipwreck (~1,000b) | https://minecraftseedfinder.com/best-minecraft-seeds/island/ |
+| 2834 | Java | 26.3 | Desert Island, Warm Ocean | Igloo (~260b), Trial Chamber (~880b), Ocean Monument (~1,035b) | https://minecraftseedfinder.com/best-minecraft-seeds/island/ |
