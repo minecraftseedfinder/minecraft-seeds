@@ -256,3 +256,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 3224 | Java | 26.3 | The Frozen Ocean Challenge | Village (~260b), Shipwreck (~470b), Woodland Mansion (~440b) | https://minecraftseedfinder.com/best-minecraft-seeds/island/ |
 | 3694 | Java | 26.3 | Classic Island Hopping | Village (~460b), Ocean Monument (~710b), Shipwreck (~1,000b) | https://minecraftseedfinder.com/best-minecraft-seeds/island/ |
 | 2834 | Java | 26.3 | Desert Island, Warm Ocean | Igloo (~260b), Trial Chamber (~880b), Ocean Monument (~1,035b) | https://minecraftseedfinder.com/best-minecraft-seeds/island/ |
+
+| 716 | Java | 26.3 | Survival, The Slow Burn | Ancient City (258b), Jungle Temple (703b), Village (850b) | https://minecraftseedfinder.com/best-minecraft-seeds/survival/ |
+| 507 | Java | 26.3 | Survival, Jungle Start | Jungle Temple (260b), Village (274b), Ocean Monument (550b) | https://minecraftseedfinder.com/best-minecraft-seeds/survival/ |
+| 3059 | Java | 26.3 | Survival, Beginner's Luck | Village (179b), Ancient City (195b), Ocean Monument (437b) | https://minecraftseedfinder.com/best-minecraft-seeds/survival/ |
