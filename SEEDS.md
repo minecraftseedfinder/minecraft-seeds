@@ -260,3 +260,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 716 | Java | 26.3 | Survival, The Slow Burn | Ancient City (258b), Jungle Temple (703b), Village (850b) | https://minecraftseedfinder.com/best-minecraft-seeds/survival/ |
 | 507 | Java | 26.3 | Survival, Jungle Start | Jungle Temple (260b), Village (274b), Ocean Monument (550b) | https://minecraftseedfinder.com/best-minecraft-seeds/survival/ |
 | 3059 | Java | 26.3 | Survival, Beginner's Luck | Village (179b), Ancient City (195b), Ocean Monument (437b) | https://minecraftseedfinder.com/best-minecraft-seeds/survival/ |
+
+| 28 | Java | 1.21 | The Loot Run | Trial chamber, ancient city, village, desert temple | https://minecraftseedfinder.com/best-minecraft-seeds/1-21/ |
+| 18 | Java | 1.21 | Cherry Grove Starter | Cherry grove, village + trial chamber | https://minecraftseedfinder.com/best-minecraft-seeds/1-21/ |
