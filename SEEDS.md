@@ -263,3 +263,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 
 | 28 | Java | 1.21 | The Loot Run | Trial chamber, ancient city, village, desert temple | https://minecraftseedfinder.com/best-minecraft-seeds/1-21/ |
 | 18 | Java | 1.21 | Cherry Grove Starter | Cherry grove, village + trial chamber | https://minecraftseedfinder.com/best-minecraft-seeds/1-21/ |
+
+| 5228 | Java | 26.3 | Giant village | 3 villages in a line within ~305b, Trial Chamber (~158b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-giant-village/ |
+| 18607 | Java | 26.3 | Giant village | 3 villages within ~320b, Trial Chambers (~200b, ~222b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-giant-village/ |
+| 12775 | Java | 26.3 | Giant village | 3 villages within ~375b + a 2-village pair, Village (~250b), Ancient Cities (~609b, ~623b), Pillager Outpost (~455b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-giant-village/ |
