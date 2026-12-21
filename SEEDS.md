@@ -267,3 +267,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 5228 | Java | 26.3 | Giant village | 3 villages in a line within ~305b, Trial Chamber (~158b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-giant-village/ |
 | 18607 | Java | 26.3 | Giant village | 3 villages within ~320b, Trial Chambers (~200b, ~222b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-giant-village/ |
 | 12775 | Java | 26.3 | Giant village | 3 villages within ~375b + a 2-village pair, Village (~250b), Ancient Cities (~609b, ~623b), Pillager Outpost (~455b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-giant-village/ |
+
+| 6597 | Java | 26.3 | Warm Water and Wrecks | Ocean Monument (~410 blocks), Shipwreck (~290 blocks), Village (~880 blocks) | https://minecraftseedfinder.com/best-minecraft-seeds/ocean/ |
+| 4408 | Java | 26.3 | Snowy Shores and Shipwrecks | Shipwreck (~180 blocks), Ocean Monument (~480 blocks), Village (~710 blocks) | https://minecraftseedfinder.com/best-minecraft-seeds/ocean/ |
+| 9079 | Java | 26.3 | The Calm Open-Water Lagoon | Ocean Monument (~620 blocks), Shipwreck (~240 blocks), Village (~940 blocks) | https://minecraftseedfinder.com/best-minecraft-seeds/ocean/ |
