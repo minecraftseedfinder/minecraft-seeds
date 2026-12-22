@@ -271,3 +271,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 6597 | Java | 26.3 | Warm Water and Wrecks | Warm Ocean (14.9%), Lukewarm Ocean (16.1%), Shipwreck (~415b), Ocean Monument (~738b), Pillager Outpost (~759b) | https://minecraftseedfinder.com/best-minecraft-seeds/ocean/ |
 | 4408 | Java | 26.3 | Snowy Shores and Shipwrecks | Snowy Plains + Snowy Taiga (~27%), Pillager Outpost (~396b), Shipwreck (~405b), Village (~387b) | https://minecraftseedfinder.com/best-minecraft-seeds/ocean/ |
 | 9079 | Java | 26.3 | The Calm Open-Water Lagoon | Ocean + Deep Ocean (~24%), Ocean Monument (~410b), Village (~805b), Shipwreck (~132b) | https://minecraftseedfinder.com/best-minecraft-seeds/ocean/ |
+
+| 1152 | Java | 26.3 | Meadow Peaks With a Trial Chamber at 172 | Mountain terrain (~285 blocks), Meadow 3.3%, Trial Chamber (~172), Ocean Monument (~592), Village (~612) | https://minecraftseedfinder.com/best-minecraft-seeds/mountains/ |
+| 872 | Java | 26.3 | Snowy Peaks and a Village in the Snow | Mountain terrain (~419 blocks), Village in snowy plains (~672), Trial Chamber (~209), Shipwreck (~304), Ancient City (~780) | https://minecraftseedfinder.com/best-minecraft-seeds/mountains/ |
+| 5308 | Java | 26.3 | Mountain Terrain 633 Blocks Out, Shipwreck at 288 | Mountain terrain (~633 blocks), Mountain biomes ~5%, Trial Chamber (~227), Shipwreck (~288), Village (~663) | https://minecraftseedfinder.com/best-minecraft-seeds/mountains/ |
