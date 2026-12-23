@@ -275,3 +275,8 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 1152 | Java | 26.3 | Meadow Peaks With a Trial Chamber at 172 | Mountain terrain (~285 blocks), Meadow 3.3%, Trial Chamber (~172), Ocean Monument (~592), Village (~612) | https://minecraftseedfinder.com/best-minecraft-seeds/mountains/ |
 | 872 | Java | 26.3 | Snowy Peaks and a Village in the Snow | Mountain terrain (~419 blocks), Village in snowy plains (~672), Trial Chamber (~209), Shipwreck (~304), Ancient City (~780) | https://minecraftseedfinder.com/best-minecraft-seeds/mountains/ |
 | 5308 | Java | 26.3 | Mountain Terrain 633 Blocks Out, Shipwreck at 288 | Mountain terrain (~633 blocks), Mountain biomes ~5%, Trial Chamber (~227), Shipwreck (~288), Village (~663) | https://minecraftseedfinder.com/best-minecraft-seeds/mountains/ |
+| 6102 | Java | 26.3 | Open Plains and Two Villages | Plains 14.0%, Savanna 5.7%, Villages (~473b, ~491b) | https://minecraftseedfinder.com/best-minecraft-seeds/building/ |
+| 10418 | Java | 26.3 | Snowy Coast With a Monument | Snowy Plains 16.0%, Plains 12.7%, Ocean Monument (~374b), Village (~537b) | https://minecraftseedfinder.com/best-minecraft-seeds/building/ |
+| 5240 | Java | 26.3 | Build Over an Ancient City | Desert 8.6%, Savanna 3.9%, Ancient City (~113b), Trial Chamber (~93b) | https://minecraftseedfinder.com/best-minecraft-seeds/building/ |
+
+|
