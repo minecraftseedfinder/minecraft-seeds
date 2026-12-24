@@ -280,3 +280,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 5240 | Java | 26.3 | Build Over an Ancient City | Desert 8.6%, Savanna 3.9%, Ancient City (~113b), Trial Chamber (~93b) | https://minecraftseedfinder.com/best-minecraft-seeds/building/ |
 
 |
+
+
+| 1311 | Java | Java (version not stated on page) | The Diamond Village Seed | Dripstone at spawn, Village (~187b), Village (~209b) | https://minecraftseedfinder.com/best-minecraft-seeds/diamonds/ |
+| 2356 | Java | Java (version not stated on page) | Dripstone and Lush Caves With a Close Village | Village (~227b), Dripstone (~181b), Lush (~362b) | https://minecraftseedfinder.com/best-minecraft-seeds/diamonds/ |
