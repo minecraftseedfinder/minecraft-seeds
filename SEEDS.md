@@ -284,3 +284,8 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 
 | 1311 | Java | Java (version not stated on page) | The Diamond Village Seed | Dripstone at spawn, Village (~187b), Village (~209b) | https://minecraftseedfinder.com/best-minecraft-seeds/diamonds/ |
 | 2356 | Java | Java (version not stated on page) | Dripstone and Lush Caves With a Close Village | Village (~227b), Dripstone (~181b), Lush (~362b) | https://minecraftseedfinder.com/best-minecraft-seeds/diamonds/ |
+
+
+| 18081 | Java | Java (version not stated on page) | Ancient City 80 Blocks Out (Snow: Only Traces) | ~0.4% cold biomes (grove only), Village ~537 blocks | https://minecraftseedfinder.com/best-minecraft-seeds/snow/ |
+| 10520 | Java | Java (version not stated on page) | Village With an Ancient City Below (No Snow Found) | ~0% cold biomes — none found, Village ~276 blocks | https://minecraftseedfinder.com/best-minecraft-seeds/snow/ |
+| 10079 | Java | Java (version not stated on page) | The Closest Village on the List (Snow: Only Traces) | ~0.5% cold biomes (grove), Village ~225 blocks | https://minecraftseedfinder.com/best-minecraft-seeds/snow/ |
