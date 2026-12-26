@@ -289,3 +289,7 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 18081 | Java | Java (version not stated on page) | Ancient City 80 Blocks Out (Snow: Only Traces) | ~0.4% cold biomes (grove only), Village ~537 blocks | https://minecraftseedfinder.com/best-minecraft-seeds/snow/ |
 | 10520 | Java | Java (version not stated on page) | Village With an Ancient City Below (No Snow Found) | 0% cold biomes (no snow), Village ~258 blocks | https://minecraftseedfinder.com/best-minecraft-seeds/snow/ |
 | 10079 | Java | Java (version not stated on page) | The Closest Village on the List (Snow: Only Traces) | ~0.4% cold biomes (grove only), Village ~173 blocks | https://minecraftseedfinder.com/best-minecraft-seeds/snow/ |
+
+| 61007777 | Bedrock | Bedrock 1.21 | Flat land | Bedrock-friendly flat plains near spawn (around X: -90, Z: 60); plains stay within a 3-block height range across a 200×200 area | https://minecraftseedfinder.com/best-minecraft-seeds/flat-land/ |
+| -20240501 | Not stated on page | version not stated on page | Flat land | Flat desert village seed; village sits on level desert around X: 240, Z: -160; nearby river and flat sand for an instant starter town | https://minecraftseedfinder.com/best-minecraft-seeds/flat-land/ |
+| 1122334455 | Not stated on page | 1.21 | Flat land | 1.21-tested plains with gentle terrain around spawn (flattest near X: 40, Z: 240); large flat meadow ringed by forest for wood, with river access for farms | https://minecraftseedfinder.com/best-minecraft-seeds/flat-land/ |
