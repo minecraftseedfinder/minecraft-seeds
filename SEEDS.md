@@ -295,5 +295,5 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 1122334455 | Not stated on page | 1.21 | Flat land | 1.21-tested plains with gentle terrain around spawn (flattest near X: 40, Z: 240); flat area extends about 250 blocks in each direction before low hills begin | https://minecraftseedfinder.com/best-minecraft-seeds/flat-land/ |
 
 | 458 | Java | 26.3 | The Portal Seed | Ruined Portal (~72b), Nether Fortress (~210 Nether blocks), Village (~594b), Stronghold (~1,020b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
-| 2453 | Bedrock | 26.60 | The 88-Block Stronghold | Stronghold (~88b), Village (~82b), Shipwreck (~200b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
-| 90 | Bedrock | 26.60 | The Balanced Bedrock Route | Ruined Portal (~107b), Trial Chamber (~104b), Village (~136b), Ancient City (~304b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
+| 2453 | Bedrock | 26.60 | The 88-Block Stronghold | Stronghold (~88b), Village (~82b), Shipwreck (~82b), Ruined Portal (~255b), Ocean Monument (~314b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
+| 90 | Bedrock | 26.60 | The Balanced Bedrock Route | Ruined Portal (~107b), Village (~136b), Nether Fortress (~185 Nether blocks), Shipwreck (~344b), Stronghold (~754b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
