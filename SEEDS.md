@@ -297,3 +297,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 458 | Java | 26.3 | The Portal Seed | Ruined Portal (~72b), Nether Fortress (~210 Nether blocks), Village (~594b), Stronghold (~1,020b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
 | 2453 | Bedrock | 26.60 | The 88-Block Stronghold | Stronghold (~88b), Village (~82b), Shipwreck (~82b), Ruined Portal (~255b), Ocean Monument (~314b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
 | 90 | Bedrock | 26.60 | The Balanced Bedrock Route | Ruined Portal (~107b), Village (~136b), Nether Fortress (~185 Nether blocks), Shipwreck (~344b), Stronghold (~754b) | https://minecraftseedfinder.com/best-minecraft-seeds/speedrunning/ |
+
+| 563 | Bedrock | Bedrock 26.60 (Xbox One / Series X|S) | Xbox | Ancient City (~97b), Desert Temple (~314b), Village (~778b) | https://minecraftseedfinder.com/best-minecraft-seeds/best-minecraft-seeds-xbox/ |
+| 768 | Bedrock | Bedrock 26.60 (Xbox One / Series X|S) | Xbox | Ancient Cities (~136b, ~152b), Villages (~168b, ~249b) | https://minecraftseedfinder.com/best-minecraft-seeds/best-minecraft-seeds-xbox/ |
