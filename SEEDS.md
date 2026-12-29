@@ -300,3 +300,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 
 | 563 | Bedrock | Bedrock 26.60 (Xbox One / Series X|S) | Xbox | Ancient City (~97b), Desert Temple (~314b), Village (~778b) | https://minecraftseedfinder.com/best-minecraft-seeds/best-minecraft-seeds-xbox/ |
 | 768 | Bedrock | Bedrock 26.60 (Xbox One / Series X|S) | Xbox | Ancient Cities (~136b, ~152b), Villages (~168b, ~249b) | https://minecraftseedfinder.com/best-minecraft-seeds/best-minecraft-seeds-xbox/ |
+| 458 | Bedrock | Bedrock 26.60 (Switch) | Switch | Village (~25b), Ocean Monument (~220b), Shipwreck (~261b), Ruined Portal (~274b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-switch/ |
+| 90 | Bedrock | Bedrock 26.60 (Switch) | Switch | Warm Ocean 6.5% (coral reef water), Ruined Portal (~107b), Village (~136b), Shipwreck (~344b), Stronghold (~754b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-switch/ |
+| 1928 | Bedrock | Bedrock 26.60 (Switch) | Switch | Ruined Portal (~11b), Village (~297b), Shipwreck (~376b), Ocean Monument (~419b), Ocean 54.9% | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-for-switch/ |
