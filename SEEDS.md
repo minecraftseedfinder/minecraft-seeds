@@ -309,3 +309,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | 147 | Bedrock | Bedrock 26.60 (PS4 & PS5) | PS4 | Village (~34 blocks), Igloo (~147), Trial Chamber (~154), Ancient City (~201) | https://minecraftseedfinder.com/best-minecraft-seeds/ps4/ |
 | 47 | Bedrock | Bedrock 26.60 (PS4 & PS5) | PS4 | 44 distinct biomes, Village (~149 blocks), Ancient City (~183), Trial Chamber (~239), Jungle Temple (~329) | https://minecraftseedfinder.com/best-minecraft-seeds/ps4/ |
 | 25 | Bedrock | Bedrock 26.60 (PS4 & PS5) | PS4 | Trial Chamber (~91 blocks), Village in snowy plains (~269), Pillager Outpost (~476), Ancient City (~557), Mushroom Fields (~1,378) | https://minecraftseedfinder.com/best-minecraft-seeds/ps4/ |
+| -666 | Eaglercraft | 1.5.2 | Eaglercraft | Dramatic classic mountains near spawn, exposed cave system around X: -90, Z: 130 | https://minecraftseedfinder.com/best-minecraft-seeds/eaglercraft/ |
+| 9001 | Eaglercraft | 1.5.2 | Eaglercraft | Island-style spawn, ocean surrounding a medium island (spawn around X: 40, Z: 40) | https://minecraftseedfinder.com/best-minecraft-seeds/eaglercraft/ |
+| 1337 | Eaglercraft | 1.5.2 | Eaglercraft | Balanced all-rounder: plains spawn, forest nearby, village within 300 blocks (around X: -260, Z: 90) | https://minecraftseedfinder.com/best-minecraft-seeds/eaglercraft/ |
