@@ -312,3 +312,6 @@ A running table of the best Minecraft seeds curated by Minecraft Seed Finder. Ev
 | -666 | Eaglercraft | 1.5.2 | Eaglercraft | Dramatic classic mountains near spawn, exposed cave system around X: -90, Z: 130 | https://minecraftseedfinder.com/best-minecraft-seeds/eaglercraft/ |
 | 9001 | Eaglercraft | 1.5.2 | Eaglercraft | Island-style spawn, ocean surrounding a medium island (spawn around X: 40, Z: 40) | https://minecraftseedfinder.com/best-minecraft-seeds/eaglercraft/ |
 | 1337 | Eaglercraft | 1.5.2 | Eaglercraft | Balanced all-rounder: plains spawn, forest nearby, village within 300 blocks (around X: -260, Z: 90) | https://minecraftseedfinder.com/best-minecraft-seeds/eaglercraft/ |
+| 666 | Java | Java (version not stated on page) | Herobrine | The original Herobrine legend, Village (~264b), lush caves (~64b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-herobrine/ |
+| 404 | Java | Java (version not stated on page) | Herobrine | The other famous cursed number, Jungle temples (~274b), deep dark (~1,400b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-herobrine/ |
+| 1471 | Java | Java (version not stated on page) | Herobrine | Pillager outpost at spawn, Pillager outpost (~129b) | https://minecraftseedfinder.com/best-minecraft-seeds/minecraft-seeds-herobrine/ |
